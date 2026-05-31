@@ -1,16 +1,101 @@
-# React + Vite
+# Memory Game Using JavaScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive Memory Card Game built with JavaScript. The objective is to match pairs of cards by remembering their positions while minimizing the number of moves.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Interactive card-flipping animations
+* Randomized card layout on every game
+* Move counter
+* Score tracking
+* Responsive design
+* Restart and replay functionality
+* Built with modern JavaScript and Vite
 
-## React Compiler
+## Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Run locally:
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The application will be available at:
+
+```text
+http://localhost:5175
+```
+
+## Technologies Used
+
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
+
+## Project Structure
+
+```text
+Memory-Game-Using-Javascript/
+│
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles/
+│
+├── public/
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## How to Play
+
+1. Click on a card to reveal its symbol.
+2. Click on a second card.
+3. If both cards match, they remain revealed.
+4. If they do not match, they flip back after a short delay.
+5. Continue until all pairs are matched.
+6. Try to complete the game in the fewest moves possible.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/SATYAPRASAD17/Memory-Game-Using-Javascript.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Memory-Game-Using-Javascript
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Future Improvements
+
+* Multiple difficulty levels
+* Timer functionality
+* Leaderboard system
+* Sound effects
+* Dark mode support
+
+## Author
+
+**Satya**
+
+GitHub: https://github.com/SATYAPRASAD17
